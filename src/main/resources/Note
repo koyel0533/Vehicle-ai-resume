@@ -10,7 +10,7 @@ requirements for the projects-->
 7.Junit Test cases
 7.Check All by postman
 
-for spring BOOT PROJECT do not use HashMap use ConcurrentHashMap
+for spring BOOT PROJECT do not use HashMap use ConcurrentHashMap(java 9) class because--->
   1.Thread Safety
   2.High Performance
   3.Locking Mechanism
